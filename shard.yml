@@ -1,0 +1,10 @@
+name: ara3849
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hands-Free Guide — interactive guide to voice commands good practices with examples and frequently asked questions (ARA 3849, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3849:
+    main: src/main.cr
