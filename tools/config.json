@@ -1,0 +1,33 @@
+{
+ "n": 3849,
+ "name": "Hands-Free Guide",
+ "function": "interactive guide to voice commands good practices with examples and frequently asked questions",
+ "palette": "#fb7185",
+ "layout": "pilltop",
+ "port": 38490,
+ "defaults": [
+  17.0,
+  44.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  748.0,
+  47.0,
+  0.59,
+  12.47
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M60 22 L72 60 L60 98 L48 60Z\" fill=\"#fb7185\"/><path d=\"M22 60 H98\" stroke=\"#fb7185\" stroke-width=\"4\" opacity=\".6\"/></svg>"
+}
